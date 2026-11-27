@@ -200,7 +200,7 @@
     <div class="calculadora-contenedor">
 
       <!-- FORMULARIO CONECTADO A PYTHON -->
-      <form class="calculadora-formulario"
+      <form class="calculadora-formulario" onsubmit="return false;">
             action="/api/calculadora"
             method="POST">
 
@@ -343,5 +343,11 @@
     </div>
   </footer>
 
-</body>
+</body><script>
+const PRECIOS = {
+  "diseno": 650000,
+  "epp": 280000,
+  "inspecciones": 350000,
+  "emergencias": 480000
+};
 </html>
