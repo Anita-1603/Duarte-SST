@@ -254,8 +254,8 @@ img {
 
 .nosotros-galeria img {
   width: 100%;
-  height: 320px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   border-radius: 14px;
   box-shadow: var(--sombra);
 }
@@ -318,14 +318,14 @@ img {
 
 .tarjeta-img {
   position: relative;
-  height: 200px;
+  height: auto;
   background-color: #E2E8F0;
 }
 
 .tarjeta-img img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 
 .badge-riesgo {
